@@ -44,7 +44,7 @@ sponsor:
   ctaHref: 'mailto:sra@vjti.ac.in'
 # img is optional: without it the sponsor renders as its name in text.
 # Set `invert: true` for artwork that is white, so it stays visible on the
-# light logo chip (the Texas Instruments file is a white silhouette).
+# light logo chip.
 # `scale` (0-1) optically balances a logo that reads heavier than the rest.
 sponsors:
   - name: Espressif
@@ -53,12 +53,10 @@ sponsors:
   - name: Lion Circuits
     href: 'https://www.lioncircuits.com/'
     img: /sponsors/Lion_circuits.png
-  - name: Solid Space
-    href: 'https://solidspace.co.in/'
-    img: /sponsors/solidspace.png
-  - name: Texas Instruments
-    href: 'https://www.ti.com/'
-    img: /sponsors/texas.png
-    invert: true
-    scale: 0.82
+  - name: Runpod
+    href: 'https://www.runpod.io/'
+    img: /sponsors/runpod.svg
+  - name: Upside Down Labs
+    href: 'https://upsidedownlabs.tech/'
+    img: /sponsors/upside-down-labs.png
 ---
