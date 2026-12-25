@@ -21,7 +21,7 @@ cards:
   - title: Achievements
     href: /activities/achievements
     desc: 'Competition wins, hackathon victories, and notable recognitions from 2010 to present.'
-  - title: Publications
-    href: /activities/publications
-    desc: 'Research papers authored by SRA members, published at international conferences.'
+  - title: Research
+    href: /activities/research
+    desc: 'Research papers authored by SRA members, published at international conferences and workshops.'
 ---

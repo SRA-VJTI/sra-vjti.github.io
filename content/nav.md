@@ -33,8 +33,8 @@ activities:
     href: /activities/opensource
   - label: Achievements
     href: /activities/achievements
-  - label: Publications
-    href: /activities/publications
+  - label: Research
+    href: /activities/research
   - label: Events
     href: /activities/events
 ---

@@ -19,7 +19,7 @@ Everything you can see on the site is in this folder.
 | Swap an event image | `events.md` (+ drop the image in `public/events/`) |
 | Add or remove an achievement | `achievements.md` |
 | Add or remove an open-source contribution | `opensource.md` |
-| Add or remove a publication | `publications.md` |
+| Add or remove a research paper | `research.md` (or the linked Google Sheet) |
 | Add or remove a startup | `startups.md` |
 | Add or remove a sponsor | `support.md` |
 | Edit CSR or sponsor copy | `support.md` |
@@ -54,6 +54,27 @@ Indentation matters. Use **two spaces** for each level. Do not use tabs.
 `Eklavya`, `Seminar`, `Workshop`, `SAC`.
 To add a new category, also add it to the `categoryOrder:` list in the
 same file.
+
+## Live Google Sheets Integration
+
+Two pages pull live data directly from public Google Sheets in the browser (while using their `.md` files as build-time fallbacks if a sheet is empty or unreachable):
+
+### Research (`/activities/research`)
+- **Fetcher**: `utils/fetchResearchSheet.js`
+- **Fallback file**: `content/research.md`
+- **Google Sheet**: `https://docs.google.com/spreadsheets/d/1VbpdyT-QCQSP4-elPkiNcAAlTdTaA16GbHL40Wn6wrk/edit`
+- **Columns** (Row 1 headers, case-insensitive):
+  - `Name` — paper title
+  - `People List` — comma- or `|`-separated list of authors
+  - `Conference/Workshop` — venue / conference / workshop name
+  - `Month/Year` — publication date (e.g. `21 August 2024`, `August 2024`, or `2024`); papers are automatically sorted newest-first
+  - `Paper Link` — URL to PDF or DOI (rendered as `Read paper ↗`)
+  - `Website/Code Link` *(optional)* — URL to project website or repository (rendered as `Website / Code ↗`)
+
+### Alumni (`/alumni`)
+- **Fetcher**: `utils/fetchAlumniSheet.js`
+- **Fallback file**: `content/alumni.md`
+- **Columns**: `Name`, `Year`, `Current`, `Previous`, `LinkedIn`, `GitHub` (use `|` to separate multiple roles in `Current`/`Previous`).
 
 ## FAQ
 

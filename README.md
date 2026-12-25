@@ -67,7 +67,7 @@ sra-vjti.github.io/
 - Responsive design
 - Dynamic content management through markdown files
 - Project showcase (Ongoing, Eklavya)
-- Publications and achievements
+- Research and achievements
 - Corporate support information
 - Contact links in the footer
 
