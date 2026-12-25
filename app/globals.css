@@ -1248,18 +1248,18 @@ img { max-width: 100%; display: block; }
 }
 
 /* =============================================
-   PUBLICATIONS
+   RESEARCH
    ============================================= */
-.pub-list { display: flex; flex-direction: column; gap: var(--s4); }
+.research-list { display: flex; flex-direction: column; gap: var(--s4); }
 
-.pub-item {
+.research-item {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: var(--s6);
   background: var(--bg-card);
 }
 
-.pub-item__title {
+.research-item__title {
   font-family: var(--font-body), sans-serif;
   font-weight: 700;
   font-size: 1.0625rem;
@@ -1268,20 +1268,20 @@ img { max-width: 100%; display: block; }
   line-height: 1.35;
 }
 
-.pub-item__authors {
+.research-item__authors {
   font-size: 0.875rem;
   color: var(--text-muted);
   margin-bottom: var(--s3);
 }
 
-.pub-item__meta {
+.research-item__meta {
   display: flex;
   align-items: center;
   gap: var(--s4);
   flex-wrap: wrap;
 }
 
-.pub-item__venue {
+.research-item__venue {
   font-family: var(--font-mono), monospace;
   font-size: 11px;
   font-weight: 500;
