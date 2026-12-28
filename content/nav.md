@@ -15,6 +15,7 @@ main:
   - label: Projects
     href: /activities/projects
   - label: Activities
+    href: /activities
     dropdown: true
   - label: People
     href: 'https://sravjti.in/webring/'

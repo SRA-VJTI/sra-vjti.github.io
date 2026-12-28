@@ -58,9 +58,9 @@ export default function Navbar({ main, activities }) {
                   onMouseEnter={() => setDropOpen(true)}
                   onMouseLeave={() => setDropOpen(false)}
                 >
-                  <button
+                  <Link
+                    href={item.href || '/activities'}
                     className={`navbar__drop-trigger${isActivities ? ' nav-active' : ''}`}
-                    onClick={() => setDropOpen((v) => !v)}
                   >
                     {item.label}
                     <svg
@@ -78,7 +78,7 @@ export default function Navbar({ main, activities }) {
                         strokeLinejoin="round"
                       />
                     </svg>
-                  </button>
+                  </Link>
                   <ul className={`navbar__dropdown${dropOpen ? ' navbar__dropdown--open' : ''}`}>
                     {activities.map((sub) => (
                       <li key={sub.href}>
