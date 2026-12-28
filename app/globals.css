@@ -321,10 +321,24 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
 }
 
+.navbar__dropdown::before {
+  content: '';
+  position: absolute;
+  top: -16px;
+  left: 0;
+  right: 0;
+  height: 16px;
+}
+
+.navbar__drop-item:hover .navbar__dropdown,
 .navbar__dropdown--open {
   opacity: 1;
   visibility: visible;
   transform: translateX(-50%) translateY(0);
+}
+
+.navbar__drop-item:hover .navbar__chevron {
+  transform: rotate(180deg);
 }
 
 .navbar__dropdown li a {
@@ -1272,6 +1286,11 @@ img { max-width: 100%; display: block; }
   font-size: 0.875rem;
   color: var(--text-muted);
   margin-bottom: var(--s3);
+}
+
+.research-item__authors strong {
+  color: var(--text);
+  font-weight: 700;
 }
 
 .research-item__meta {
