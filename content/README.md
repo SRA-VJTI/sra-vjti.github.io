@@ -18,7 +18,7 @@ Everything you can see on the site is in this folder.
 | Add or remove an event | `events.md` |
 | Swap an event image | `events.md` (+ drop the image in `public/events/`) |
 | Add or remove an achievement | `achievements.md` |
-| Add or remove an open-source contribution | `opensource.md` |
+| Add or remove an open-source contribution | `opensource.md` (or the linked Google Sheet) |
 | Add or remove a research paper | `research.md` (or the linked Google Sheet) |
 | Add or remove a startup | `startups.md` |
 | Add or remove a sponsor | `support.md` |
@@ -57,12 +57,13 @@ same file.
 
 ## Live Google Sheets Integration
 
-Two pages pull live data directly from public Google Sheets in the browser (while using their `.md` files as build-time fallbacks if a sheet is empty or unreachable):
+Three pages pull live data directly from public Google Sheets in the browser (while using their `.md` files as build-time fallbacks if a sheet is empty or unreachable):
 
 ### Research (`/activities/research`)
 - **Fetcher**: `utils/fetchResearchSheet.js`
 - **Fallback file**: `content/research.md`
-- **Google Sheet**: `https://docs.google.com/spreadsheets/d/1VbpdyT-QCQSP4-elPkiNcAAlTdTaA16GbHL40Wn6wrk/edit`
+- **Google Sheet**: `https://docs.google.com/spreadsheets/d/1pH8ifSZ9tfXk3ln0AD4JHwwXYuDtOrTW0aT52sTQ8kk/edit`
+- **Formatting**: Wrap text in `**...**` (e.g. `**Author Name**`) to render it **bold** on the site. Native Google Sheets bold formatting is stripped by the CSV export.
 - **Columns** (Row 1 headers, case-insensitive):
   - `Name` — paper title
   - `People List` — comma- or `|`-separated list of authors
@@ -70,6 +71,19 @@ Two pages pull live data directly from public Google Sheets in the browser (whil
   - `Month/Year` — publication date (e.g. `21 August 2024`, `August 2024`, or `2024`); papers are automatically sorted newest-first
   - `Paper Link` — URL to PDF or DOI (rendered as `Read paper ↗`)
   - `Website/Code Link` *(optional)* — URL to project website or repository (rendered as `Website / Code ↗`)
+
+### Open Source (`/activities/opensource`)
+- **Fetcher**: `utils/fetchOpenSourceSheet.js`
+- **Fallback file**: `content/opensource.md`
+- **Google Sheet**: `https://docs.google.com/spreadsheets/d/1H4D__lUpKynPVgzySGjCiX2DuA4HCj6aygi68v6M5fo/edit`
+- **Columns** (Row 1 headers, case-insensitive):
+  - `Contributor` — contributor name
+  - `Year` — year (e.g. `2025`); entries are grouped and sorted newest-first
+  - `Organization` *(optional)* — organization name
+  - `Program` — program name (e.g. `GSoC`, `LFX`, `OSPP`)
+  - `Description` *(optional)* — short summary of the contribution
+  - `PR Link` *(optional)* — URL to pull request or final report (rendered as `PR ↗`)
+  - `GitHub Link` *(optional)* — URL to contributor's GitHub profile (rendered as `GitHub ↗`)
 
 ### Alumni (`/alumni`)
 - **Fetcher**: `utils/fetchAlumniSheet.js`
