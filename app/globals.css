@@ -1288,6 +1288,11 @@ img { max-width: 100%; display: block; }
   margin-bottom: var(--s3);
 }
 
+.research-item__authors strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
 .research-item__meta {
   display: flex;
   align-items: center;
