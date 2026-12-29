@@ -11,6 +11,10 @@ eyebrow: Activities
 title: Achievements
 desc: 'Competition wins, hackathon victories, and notable recognitions.'
 achievements:
+  - title: Hardware Hackathon 4.0 - 3rd Place
+    year: 2026
+  - title: Hardware Hackathon 4.0 - 7th Place
+    year: 2026
   - title: Smart India Hackathon Finalists
     year: 2025
   - title: Smart India Hackathon Finalists
